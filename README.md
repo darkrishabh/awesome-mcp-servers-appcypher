@@ -181,6 +181,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://framerusercontent.com/images/ijlYG00LOcMD6zR1XLMxHbAwZkM.png" height="14" /> [VideoDB Director](https://github.com/video-db/agent-toolkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - Create AI-powered video workflows including automatic editing, content moderation, voice cloning, highlight generation, and searchable video moments—all accessible via simple APIs and intuitive chat-based interfaces.
 
 <br />
+- [Simple Agent Store](https://github.com/darkrishabh/simple-agent-store) - Local SQLite storage for notes, todos, and JSON objects shared across MCP clients. Includes a browser dashboard.
 
 ## 💬 <a name="communication"></a>Communication
 
